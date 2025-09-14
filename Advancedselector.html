@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Advanced selectors
+        </title>
+        <style>
+            body{
+                font-family: 'Times New Roman', Times, serif;
+                background-color: crimson;
+                color:cyan
+            }
+            a{
+                color:deeppink;
+
+            }
+            a:hover{
+                color:violet
+            }
+            ul>li{
+                font-weight: bold;
+            }
+            h1+p{
+                background-color:burlywood;
+                padding: 10px;
+                border-radius: 5px;
+            }
+            ul li::before{
+                content:"🌑"
+            }
+            a::after{
+                content:"🚀"
+            }
+            p::first-letter{
+                font-size:200%;
+                color:black;
+            }
+            p:not(:first-of-type){
+                text-decoration: underline;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>welcome to this space explorer club</h1>
+        <ul>
+            <li>Moon missions</li>
+            <li>Mars rovers</li>
+            <li>International space station</li>
+            <li>Telescope and stars</li>
+            <li>Black hole mysteryes</li>
+        </ul>
+        <p>Space has 0 gravity</p>
+        <p>Space is a silent, cold vacuum, home to more stars than grains of sand on Earth and over two trillion galaxies</p>
+        <a href="#">Join our mission</a><br>
+        <a href="#">latest space news</a><br>
+        <a href="#">Gallery of the Universe</a><br>
+    </body>
+</html>
